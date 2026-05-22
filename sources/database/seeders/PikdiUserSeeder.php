@@ -38,7 +38,7 @@ class PikdiUserSeeder extends Seeder
             ]
         );
 
-        $roleSuperAdmin = Role::query()->firstOrCreate(['name' => 'super admin template']);
+        $roleSuperAdmin = Role::query()->firstOrCreate(['name' => 'super admin '. config('app.module.name')]);
 
         $pikdiUser->assignRole($roleSuperAdmin);
 

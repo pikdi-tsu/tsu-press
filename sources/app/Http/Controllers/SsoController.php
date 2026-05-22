@@ -132,7 +132,7 @@ class SsoController extends Controller
                     ]);
                 }
 
-                return redirect()->route('dashboard')
+                return redirect('/filament-admin')
                     ->with('success', 'Login Berhasil! Selamat Datang, ' . $user->name);
             } catch (\Exception $e) {
                 Auth::logout();

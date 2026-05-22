@@ -45,7 +45,7 @@
 
         <li class="dropdown user user-menu" style="margin-top: 8px;">
             <a href="#" class="dropdown-toggle" data-toggle="dropdown">
-                {{-- <img src="{{ asset('public/assets/dist/img/user2-160x160.jpg') }}" class="user-image" alt="User Image"> --}}
+                {{-- <img src="{{ asset('assets/dist/img/user2-160x160.jpg') }}" class="user-image" alt="User Image"> --}}
                 <i class="fas fa-user-cog"></i>
                 {{-- <span class="hidden-xs">Hi, {{Auth::user()->name}}</span> --}}
             </a>

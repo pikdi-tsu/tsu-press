@@ -1,31 +1,76 @@
-# <p align="center"> TSU Project Template <br> (Modular Monolith Edition) </p>
+# <p align="center">️ TSU Press <br> Enterprise-Grade Campus Content Management System  </p>
 
-## 📢 Description
+---
 
-Template aplikasi berbasis Laravel yang dikustomisasi dengan pendekatan arsitektur *Modular Monolith*. Proyek ini dirancang untuk mengakomodasi kompleksitas sistem informasi akademik dengan memisahkan logika bisnis berdasarkan domain (Modul), bukan hanya berdasarkan lapisan teknis.
+**TSU Press** adalah platform Sistem Manajemen Konten (CMS) terpusat dan modern yang dirancang secara eksklusif untuk ekosistem **Universitas Tiga Serangkai (TSU)**.
 
-## 📋 Project Overview
+Dibangun dengan arsitektur masa depan yang menitikberatkan pada keamanan, skalabilitas, dan efisiensi, TSU Press memfasilitasi setiap Fakultas dan Unit kerja di lingkungan kampus untuk mengelola portal berita, artikel, dan halaman informasinya masing-masing dalam satu ekosistem *codebase* yang solid.
 
-Proyek ini adalah *boilerplate* yang memindahkan struktur standar Laravel (`app/`) ke dalam direktori kustom `sources/` untuk mendukung skalabilitas jangka panjang.
-Saat ini, aplikasi berjalan menggunakan **koneksi database langsung (Direct DB)** dengan autentikasi lokal berbasis sesi. Namun, arsitektur kode (Service Layer) telah disiapkan untuk transisi menuju implementasi berbasis API (*API-Driven*) di masa mendatang tanpa perlu merombak struktur utama.
+Proyek ini merupakan bentuk dedikasi tim IT **PIKDI** dalam memadukan standar keamanan tradisional yang kokoh—melalui pemisahan struktur direktori inti (`sources`)—dengan antarmuka pengguna (UI/UX) mutakhir berbasis Filament.
 
-## 🏗️ Struktur Direktori & Arsitektur
+---
 
-Perbedaan mendasar pada template ini adalah lokasi *core logic*. Direktori `sources/` berfungsi sebagai root namespace utama untuk menggantikan `app/` standar, dengan pembagian sebagai berikut:
+## 🚀 Fitur Unggulan (Core Capabilities)
 
-```text
-root/
-├── public/assets/      # Aset statis (AdminLTE, Plugins, Custom UI)
-├── sources/            # Direktori Utama Logika Aplikasi
-│   ├── app/            # Logika Global (Shared Controllers, Models, Helpers)
-│   └── Modules/        # Domain-Driven Modules
-│       ├── Admin/      # Modul khusus manajemen Administrator & Konfigurasi
-│       ├── System/     # Modul pengaturan sistem inti
-│       └── Users/      # Modul manajemen pengguna (Dosen, Tendik, Mahasiswa)
+* 🏢 **Sistem Multi-Tenancy Independen:** Didukung oleh `stancl/tenancy`, sistem ini mengisolasi *database* setiap Fakultas (Tenant). Hal ini menjamin integritas data, privasi unit, dan kemudahan skalabilitas di masa depan.
+* 🔐 **Integrasi SSO TSU Homebase:** Menghargai efisiensi pengguna dengan menyediakan jalur otentikasi tunggal (*Single Sign-On*). Sivitas akademika tidak perlu mengingat kredensial baru untuk mulai menulis dan mengelola konten.
+* 🛡️ **Secured Directory Architecture:** Mengimplementasikan standar keamanan *hosting* tingkat lanjut dengan menyembunyikan *core files* Laravel di dalam folder `sources`, hanya mengekspos direktori `public` ke publik.
+* 👥 **Advanced Access & Identity Management:** Dilengkapi dengan sistem hierarki *Role* dan *Permission* dinamis (Global vs Lokal) yang sangat presisi, memastikan setiap *user* hanya memiliki hak akses sesuai dengan wewenangnya.
+* 📝 **Next-Gen Content Builder:** Menggunakan kombinasi *drag-and-drop page builder* (Fabricator), *rich text editor* mutakhir (Tiptap), dan manajemen aset visual (Curator) untuk pengalaman penulisan artikel yang profesional dan intuitif.
+* 🔍 **Automated SEO & Indexing:** Struktur konten yang ramah mesin pencari, didukung oleh *generator sitemap* otomatis untuk memastikan publikasi kampus cepat terindeks oleh Google.
+
+---
+
+## 🛠️ Spesifikasi Teknologi (Tech Stack)
+
+Sistem ini dikembangkan menggunakan teknologi *open-source* terbaik di kelasnya:
+
+* **Core Framework:** Laravel 12
+* **Admin Panel & UI:** Filament v3.3
+* **Tenancy Engine:** Stancl Tenancy (^3.9)
+* **Authorization:** Spatie Permission (^6.24) & Filament Shield
+* **Content Management:** Filament Fabricator, Awcodes Curator, Tiptap Editor, Filament Peek
+* **Marketing & SEO:** Laravel Filament SEO, Spatie Sitemap
+
+---
+
+## ⚙️ Panduan Instalasi Development (Local Environment)
+
+Dikarenakan TSU Press menggunakan struktur direktori khusus (`sources`), ikuti langkah-langkah berikut untuk melakukan *setup* di lingkungan lokal:
+
+### 1. Inisialisasi Repository
+```bash
+git clone [URL_REPO_TSU_PRESS] tsu-press
+cd tsu-press
 ```
 
-Implementasi ini menggunakan pola nwidart/laravel-modules untuk memastikan setiap domain bisnis terisolasi dengan baik.
+### 2. Instalasi Dependensi
+Pastikan PHP (minimal v8.2) dan Composer sudah terkonfigurasi dengan baik.
+```bash
+composer install
+npm install
+```
 
+### 3. Konfigurasi Environment
+Salin *template* konfigurasi dan sesuaikan kredensial *database* Anda.
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+*(Catatan: Buat sebuah database utama yang kosong, misal `tsu_press_v2`, dan pastikan koneksi di `.env` sudah sesuai).*
+
+### 4. Eksekusi Migrasi & Akses Aplikasi
+Lakukan migrasi struktur *database* pusat dan jalankan *server* pengembangan.
+```bash
+php artisan migrate
+php artisan serve
+```
+
+---
+
+> *"Preserving the past through secure standards, innovating the future through seamless technology."*
+
+**© 2026 PIKDI - Tiga Serangkai University | Developed by AncaSea & Team**
 ## 🛠️ Spesifikasi Teknis (Tech Stack)
 
 - Framework Core: Laravel

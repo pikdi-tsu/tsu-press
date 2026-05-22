@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title') - TSU Homebase</title>
 
-    <link rel="icon" href="{{ asset('public/assetsku/img/favicon/favicon.ico') }}" type="image/x-icon"/>
-    <link rel="shortcut icon" href="{{ asset('public/assetsku/img/favicon/favicon.ico') }}" type="image/x-icon"/>
+    <link rel="icon" href="{{ asset('assetsku/img/favicon/favicon.ico') }}" type="image/x-icon"/>
+    <link rel="shortcut icon" href="{{ asset('assetsku/img/favicon/favicon.ico') }}" type="image/x-icon"/>
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -35,7 +35,7 @@
 <div class="min-h-screen flex flex-col items-center justify-center text-center px-4">
     <div class="mb-6">
         <a href="{{ route('dashboard') }}" class="flex justify-center transform hover:scale-105 transition-transform duration-300">
-            <img src="{{ asset('public/assetsku/img/logotsu.png') }}" alt="Ikon Tiga Serangkai University" width="60px" />
+            <img src="{{ asset('assetsku/img/logotsu.png') }}" alt="Ikon Tiga Serangkai University" width="60px" />
         </a>
     </div>
 

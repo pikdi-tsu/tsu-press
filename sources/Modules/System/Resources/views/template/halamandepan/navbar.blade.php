@@ -5,7 +5,7 @@
           <div class="container">
             <!-- Brand and toggle get grouped for better mobile display -->
             <a class="navbar-brand logo_h" href="{{ route('indexing') }}"
-              ><img src="{{asset('public/assetsku/img/tsu.png')}}" alt=""
+              ><img src="{{asset('assetsku/img/tsu.png')}}" alt=""
             /></a>
             <button
               class="navbar-toggler"

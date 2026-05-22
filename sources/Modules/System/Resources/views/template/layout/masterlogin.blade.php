@@ -4,25 +4,25 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="{{ asset('public/assetsku/img/logotsu.png') }}" type="image/png" />
+    <link rel="icon" href="{{ asset('assetsku/img/logotsu.png') }}" type="image/png" />
     <title>TSU - {{$title}}</title>
 
     <!-- Google Font: Source Sans Pro -->
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
     <!-- Font Awesome Icons -->
-{{--    <link rel="stylesheet" href="{{ asset('public/assets/plugins/fontawesome-free/css/all.min.css') }}">--}}
-    <link rel="stylesheet" href="{{asset('public/assets/plugins/fontawesome-free-7.1.0-web/css/all.min.css')}}">
+{{--    <link rel="stylesheet" href="{{ asset('assets/plugins/fontawesome-free/css/all.min.css') }}">--}}
+    <link rel="stylesheet" href="{{asset('assets/plugins/fontawesome-free-7.1.0-web/css/all.min.css')}}">
     <!-- Theme style -->
-    <link rel="stylesheet" href="{{ asset('public/assets/dist/css/adminlte.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/dist/css/adminlte.min.css') }}">
     <!-- icheck bootstrap -->
-    <link rel="stylesheet" href="{{ asset('public/assets/plugins/icheck-bootstrap/icheck-bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/plugins/icheck-bootstrap/icheck-bootstrap.min.css') }}">
     <!-- Select2 -->
-    <link rel="stylesheet" href="{{asset('public/assets/plugins/select2/css/select2.min.css')}}">
-    <link rel="stylesheet" href="{{asset('public/assets/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css')}}">
+    <link rel="stylesheet" href="{{asset('assets/plugins/select2/css/select2.min.css')}}">
+    <link rel="stylesheet" href="{{asset('assets/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css')}}">
     <!-- SweetAlert 2 -->
-    <link rel="stylesheet" href="{{ asset('public/assets/plugins/sweetalert2/sweetalert2.min.css') }}">
-    <script src="{{ asset('public/assets/plugins/sweetalert2/sweetalert2.all.min.js') }}"></script>
+    <link rel="stylesheet" href="{{ asset('assets/plugins/sweetalert2/sweetalert2.min.css') }}">
+    <script src="{{ asset('assets/plugins/sweetalert2/sweetalert2.all.min.js') }}"></script>
     @yield('link_href')
 </head>
 
@@ -32,7 +32,7 @@
         <nav class="main-header navbar navbar-expand-md navbar-light bg-lightblue text-sm">
             <div class="container">
                 <a href="{{ route('indexing') }}" class="navbar-brand">
-                    <img src="{{ asset('public/assetsku/img/logotsu.png') }}" alt="AdminLTE Logo" class="brand-image"
+                    <img src="{{ asset('assetsku/img/logotsu.png') }}" alt="AdminLTE Logo" class="brand-image"
                         style="opacity: .8">
                     <span class="brand-text font-weight-light">Tiga Serangkai University</span>
                 </a>
@@ -60,15 +60,15 @@
     <!-- REQUIRED SCRIPTS -->
 
     <!-- jQuery -->
-    <script src="{{ asset('public/assets/plugins/jquery/jquery.min.js') }}"></script>
+    <script src="{{ asset('assets/plugins/jquery/jquery.min.js') }}"></script>
     <!-- Bootstrap 4 -->
-    <script src="{{ asset('public/assets/plugins/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
+    <script src="{{ asset('assets/plugins/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
     <!-- AdminLTE App -->
-    <script src="{{ asset('public/assets/dist/js/main.js') }}"></script>
-    <script src="{{ asset('public/assets/dist/js/adminlte.min.js') }}"></script>
-    <script src="{{ asset('public/assets/dist/js/sweetalert.js') }}"></script>
+    <script src="{{ asset('assets/dist/js/main.js') }}"></script>
+    <script src="{{ asset('assets/dist/js/adminlte.min.js') }}"></script>
+    <script src="{{ asset('assets/dist/js/sweetalert.js') }}"></script>
     <!-- Select2 -->
-    <script src="{{ asset('public/assets/plugins/select2/js/select2.full.min.js') }}"></script>
+    <script src="{{ asset('assets/plugins/select2/js/select2.full.min.js') }}"></script>
     <script>
         @if (Session::has('alert'))
             Swal.fire('{{ session('alert')['title'] }}', '{{ session('alert')['message'] }}',

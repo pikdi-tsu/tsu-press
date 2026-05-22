@@ -12,19 +12,19 @@
 
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="{{asset('public/assetsku/js/jquery-3.2.1.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/js/popper.js')}}"></script>
-    <script src="{{asset('public/assetsku/js/bootstrap.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/vendors/nice-select/js/jquery.nice-select.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/vendors/owl-carousel/owl.carousel.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/js/owl-carousel-thumb.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/js/jquery.ajaxchimp.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/js/mail-script.js')}}"></script>
+    <script src="{{asset('assetsku/js/jquery-3.2.1.min.js')}}"></script>
+    <script src="{{asset('assetsku/js/popper.js')}}"></script>
+    <script src="{{asset('assetsku/js/bootstrap.min.js')}}"></script>
+    <script src="{{asset('assetsku/vendors/nice-select/js/jquery.nice-select.min.js')}}"></script>
+    <script src="{{asset('assetsku/vendors/owl-carousel/owl.carousel.min.js')}}"></script>
+    <script src="{{asset('assetsku/js/owl-carousel-thumb.min.js')}}"></script>
+    <script src="{{asset('assetsku/js/jquery.ajaxchimp.min.js')}}"></script>
+    <script src="{{asset('assetsku/js/mail-script.js')}}"></script>
     <!--gmaps Js-->
     <script src="https://maps.googleapis.com/maps/api/js?key={{ config('app.gmaps.api.key') }}"></script>
-    <script src="{{asset('public/assetsku/js/gmaps.min.js')}}"></script>
-    <script src="{{asset('public/assetsku/js/theme.js')}}"></script>
-{{--    <script src="{{ asset('public/assets/dist/js/sweetalert.js') }}"></script>--}}
+    <script src="{{asset('assetsku/js/gmaps.min.js')}}"></script>
+    <script src="{{asset('assetsku/js/theme.js')}}"></script>
+{{--    <script src="{{ asset('assets/dist/js/sweetalert.js') }}"></script>--}}
 
     <script>
         @if (Session::has('alert'))

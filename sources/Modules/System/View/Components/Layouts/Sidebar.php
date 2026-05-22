@@ -15,7 +15,6 @@ class Sidebar extends Component
     public function __construct()
     {
         // Logic ambil menu dari Database
-        // Kita eager load 'children' biar query-nya efisien
         $this->menus = MenuSidebar::query()->whereNull('parent_id')
             ->where('isactive', 1)
             ->with(['children' => function ($query) {
@@ -27,7 +26,7 @@ class Sidebar extends Component
 
     public function render()
     {
-        // Arahkan ke View yang ada di dalam Module System
+        // View di Module System
         // Format: 'nama-module::path.to.view'
         return view('system::components.layouts.sidebar');
     }
